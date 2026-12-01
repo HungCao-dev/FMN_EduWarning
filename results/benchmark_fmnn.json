@@ -1,0 +1,18 @@
+{
+  "model_id": "FMNN",
+  "model_name": "FMNN (2-Stage)",
+  "test_accuracy": 99.8197,
+  "test_precision": 96.3713,
+  "test_recall": 98.8416,
+  "test_f1": 97.5731,
+  "test_sensitivity": 97.8261,
+  "test_specificity": 99.8572,
+  "test_tn": 4894,
+  "test_fp": 7,
+  "test_fn": 2,
+  "test_tp": 90,
+  "test_hocluc_acc": 99.4793,
+  "test_hocluc_f1": 97.1405,
+  "fit_time_sec": 25.2656,
+  "infer_time_sec": 4.7122
+}
